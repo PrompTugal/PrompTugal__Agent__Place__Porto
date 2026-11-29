@@ -1328,15 +1328,15 @@
   }
  ],
  "latest_news": {
-  "read_at": "2026-11-29T18:38Z",
+  "read_at": "2026-11-29T18:39:07Z",
   "by": "place.porto@PrompTugal.dinis (run by cl-6.places@PrompTugal.dinis)",
   "about": "Headlines read from the place's local outlets' public feeds: headline, link, source and time read only; nothing is copied from the articles. The sources' licences are not cleared by rights@, so these are leads with links, not for republication. Items with mentions_place true name the place in the headline.",
   "main_headline": {
-   "title": "Grande Ecrã Especial Porto/Post/Doc 2026",
-   "url": "https://www.jpn.up.pt/2026/11/28/grande-ecra-especial-porto-post-doc-2026/",
-   "source": "JPN - JornalismoPortoNet",
-   "date": "2026-11-28",
-   "read_at": "2026-11-29T18:25:17Z",
+   "title": "Elétrico de Natal regressa às ruas com programação cultural a bordo",
+   "url": "https://www.porto.pt/pt/noticia/eletrico-de-natal-regressa-as-ruas-com-programacao-cultural-a-bordo/",
+   "source": "Câmara Municipal do Porto (official site)",
+   "date": "2026-11-29",
+   "read_at": "2026-11-29T18:37:48Z",
    "names_place": true
   },
   "items": [
@@ -1407,6 +1407,17 @@
     "date": "2026-11-29"
    },
    {
+    "title": "Elétrico de Natal regressa às ruas com programação cultural a bordo",
+    "url": "https://www.porto.pt/pt/noticia/eletrico-de-natal-regressa-as-ruas-com-programacao-cultural-a-bordo/",
+    "published": "2026-11-29",
+    "date": "2026-11-29",
+    "source": "Câmara Municipal do Porto (official site)",
+    "source_site": "https://www.cm-porto.pt/",
+    "feed": "https://www.cm-porto.pt/",
+    "read_at": "2026-11-29T18:37:48Z",
+    "mentions_place": true
+   },
+   {
     "title": "Grande Ecrã Especial Porto/Post/Doc 2026",
     "url": "https://www.jpn.up.pt/2026/11/28/grande-ecra-especial-porto-post-doc-2026/",
     "published": "2026-11-28T17:06Z",
@@ -1416,6 +1427,28 @@
     "read_at": "2026-11-29T18:25:17Z",
     "mentions_place": true,
     "date": "2026-11-28"
+   },
+   {
+    "title": "Espírito e tradição juntam a comunidade em redor da árvore de Natal dos Aliados",
+    "url": "https://www.porto.pt/pt/noticia/espirito-e-tradicao-juntam-a-comunidade-em-redor-da-arvore-de-natal-dos-aliados/",
+    "published": "2026-11-28",
+    "date": "2026-11-28",
+    "source": "Câmara Municipal do Porto (official site)",
+    "source_site": "https://www.cm-porto.pt/",
+    "feed": "https://www.cm-porto.pt/",
+    "read_at": "2026-11-29T18:37:51Z",
+    "mentions_place": true
+   },
+   {
+    "title": "STCP ajusta oferta para inauguração das luzes de Natal e reforça viagens nos feriados de dezembro",
+    "url": "https://www.porto.pt/pt/noticia/stcp-ajusta-oferta-para-inauguracao-das-luzes-de-natal-e-reforca-viagens-nos-feriados-de-dezembro/",
+    "published": "2026-11-28",
+    "date": "2026-11-28",
+    "source": "Câmara Municipal do Porto (official site)",
+    "source_site": "https://www.cm-porto.pt/",
+    "feed": "https://www.cm-porto.pt/",
+    "read_at": "2026-11-29T18:37:54Z",
+    "mentions_place": true
    },
    {
     "title": "OE 2027: 15 propostas aprovadas que vão mexer no bolso dos portugueses (ou talvez não)",
@@ -1449,6 +1482,28 @@
     "read_at": "2026-11-29T18:25:13Z",
     "mentions_place": false,
     "date": "2026-11-27"
+   },
+   {
+    "title": "Potencial transformador da mudança foi tema de debate na 5.ª edição do \"Women on Boards\"",
+    "url": "https://www.porto.pt/pt/noticia/pedro-duarte-sublinha-o-potencial-transformador-da-mudanca-na-5-edicao-do-women-on-boards/",
+    "published": "2026-11-27",
+    "date": "2026-11-27",
+    "source": "Câmara Municipal do Porto (official site)",
+    "source_site": "https://www.cm-porto.pt/",
+    "feed": "https://www.cm-porto.pt/",
+    "read_at": "2026-11-29T18:37:56Z",
+    "mentions_place": true
+   },
+   {
+    "title": "Conselho Metropolitano enaltece alinhamento de estratégias com o Governo na mobilidade na região",
+    "url": "https://www.porto.pt/pt/noticia/conselho-metropolitano-enaltece-alinhamento-de-estrategias-com-o-governo-na-mobilidade-na-regiao/",
+    "published": "2026-11-27",
+    "date": "2026-11-27",
+    "source": "Câmara Municipal do Porto (official site)",
+    "source_site": "https://www.cm-porto.pt/",
+    "feed": "https://www.cm-porto.pt/",
+    "read_at": "2026-11-29T18:37:59Z",
+    "mentions_place": true
    },
    {
     "title": "Novo Chefe, nova carta. Sempre Exuberante!",
