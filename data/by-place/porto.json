@@ -1328,15 +1328,15 @@
   }
  ],
  "latest_news": {
-  "read_at": "2026-12-01T00:53Z",
+  "read_at": "2026-12-01T00:54:14Z",
   "by": "place.porto@PrompTugal.dinis (run by cl-6.places@PrompTugal.dinis)",
   "about": "Headlines read from the place's local outlets' public feeds: headline, link, source and time read only; nothing is copied from the articles. The sources' licences are not cleared by rights@, so these are leads with links, not for republication. Items with mentions_place true name the place in the headline.",
   "main_headline": {
-   "title": "Grande Ecrã Especial Porto/Post/Doc 2026",
-   "url": "https://www.jpn.up.pt/2026/11/28/grande-ecra-especial-porto-post-doc-2026/",
-   "source": "JPN - JornalismoPortoNet",
-   "date": "2026-11-28",
-   "read_at": "2026-12-01T00:41:32Z",
+   "title": "Porto serve de exemplo às políticas públicas na resposta de pernoita para pessoas em situação de sem abrigo",
+   "url": "https://www.porto.pt/pt/noticia/porto-serve-de-exemplo-as-politicas-publicas-na-resposta-de-pernoita-para-pessoas-em-situacao-de-sem-abrigo/",
+   "source": "Câmara Municipal do Porto (official site)",
+   "date": "2026-11-30",
+   "read_at": "2026-12-01T00:52:47Z",
    "names_place": true
   },
   "items": [
@@ -1515,6 +1515,61 @@
     "read_at": "2026-12-01T00:41:26Z",
     "mentions_place": false,
     "date": "2026-11-30"
+   },
+   {
+    "title": "Porto serve de exemplo às políticas públicas na resposta de pernoita para pessoas em situação de sem abrigo",
+    "url": "https://www.porto.pt/pt/noticia/porto-serve-de-exemplo-as-politicas-publicas-na-resposta-de-pernoita-para-pessoas-em-situacao-de-sem-abrigo/",
+    "published": "2026-11-30",
+    "date": "2026-11-30",
+    "source": "Câmara Municipal do Porto (official site)",
+    "source_site": "https://www.cm-porto.pt/",
+    "feed": "https://www.cm-porto.pt/",
+    "read_at": "2026-12-01T00:52:47Z",
+    "mentions_place": true
+   },
+   {
+    "title": "Conselho Local de Ação Social reúne com a secretária de Estado",
+    "url": "https://www.porto.pt/pt/noticia/conselho-local-de-acao-social-reune-com-a-secretaria-de-estado/",
+    "published": "2026-11-30",
+    "date": "2026-11-30",
+    "source": "Câmara Municipal do Porto (official site)",
+    "source_site": "https://www.cm-porto.pt/",
+    "feed": "https://www.cm-porto.pt/",
+    "read_at": "2026-12-01T00:52:50Z",
+    "mentions_place": true
+   },
+   {
+    "title": "Município recebe cinco habitações para integrar o mercado de arrendamento acessível",
+    "url": "https://www.porto.pt/pt/noticia/municipio-recebe-cinco-habitacoes-para-integrar-o-mercado-de-arrendamento-acessivel/",
+    "published": "2026-11-30",
+    "date": "2026-11-30",
+    "source": "Câmara Municipal do Porto (official site)",
+    "source_site": "https://www.cm-porto.pt/",
+    "feed": "https://www.cm-porto.pt/",
+    "read_at": "2026-12-01T00:52:53Z",
+    "mentions_place": true
+   },
+   {
+    "title": "Associação para o Planeamento da Família vence Prémio Manuel António da Mota",
+    "url": "https://www.porto.pt/pt/noticia/associacao-para-o-planeamento-da-familia-vence-premio-manuel-antonio-da-mota/",
+    "published": "2026-11-30",
+    "date": "2026-11-30",
+    "source": "Câmara Municipal do Porto (official site)",
+    "source_site": "https://www.cm-porto.pt/",
+    "feed": "https://www.cm-porto.pt/",
+    "read_at": "2026-12-01T00:52:56Z",
+    "mentions_place": true
+   },
+   {
+    "title": "STCP reforça serviço em Campanhã com novo percurso na linha 404",
+    "url": "https://www.porto.pt/pt/noticia/stcp-reforca-servico-em-campanha-com-novo-percurso-na-linha-404/",
+    "published": "2026-11-30",
+    "date": "2026-11-30",
+    "source": "Câmara Municipal do Porto (official site)",
+    "source_site": "https://www.cm-porto.pt/",
+    "feed": "https://www.cm-porto.pt/",
+    "read_at": "2026-12-01T00:52:59Z",
+    "mentions_place": true
    },
    {
     "title": "Grande Ecrã Especial Porto/Post/Doc 2026",
